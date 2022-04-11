@@ -15,3 +15,9 @@ MEMORIA DINAMICA: Permite crear o destruir espacios de la memoria, según indica
 * Utiliza una parte de la memoria principal denominada heap.
 * Apoya el uso eficiente de la memoria durante la ejecución
 * Requiere de apuntadores que almacenen direcciones de memoria real.
+* Para reservar memoria se hace uso en lenguaje C de malloc y free.
+* Cada vez que se reserve memoria para la ejecucion de un programa, esta debe ser liberada antes de salir del programa.
+
+### Cuando Utilizar memoria dinámica o estática
+El uso de memoria dinámica es necesario cuando no se sabe el numero exacto de elementos a tratar, ya que si se usa memoria estatica, estos datos no pueden cambiarse durante la ejecución y tampoco ser liberada manualmente.
+
